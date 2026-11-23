@@ -46,6 +46,11 @@
       "ingredientId": "ing-tomato",
       "quantity": "half",
       "note": "Chop into little pieces"
+    },
+    {
+      "ingredientId": "ing-potato",
+      "quantity": "Little bit",
+      "note": "Chop into small cubes"
     }
   ],
   "steps": [
@@ -83,7 +88,7 @@
     }
   ],
   "createdAt": "2026-10-29T19:38:00.060Z",
-  "updatedAt": "2026-11-23T17:55:44.523Z",
+  "updatedAt": "2026-11-23T17:57:59.632Z",
   "prepDurationMinutes": 30,
   "waitingDurationMinutes": 5,
   "cookDurationMinutes": 10,
