@@ -9,7 +9,7 @@
     {
       "ingredientId": "ingredient-green-beans-3caf7e",
       "quantity": "500 gr",
-      "note": "Wash and cut small pieces"
+      "note": "Wash and cut small pieces, and soak in water"
     },
     {
       "ingredientId": "ing-onion",
@@ -41,46 +41,52 @@
     {
       "ingredientId": "ing-turmeric-powder-a60550b4",
       "quantity": "1 tea spoon"
+    },
+    {
+      "ingredientId": "ing-tomato",
+      "quantity": "half",
+      "note": "Chop into little pieces"
     }
   ],
   "steps": [
     {
       "id": "2f5aaf1c-bc5d-4dec-891b-27e15ed87b88",
-      "instruction": "Wash and cut small pieces.  Take  cooker put oil stove on."
+      "instruction": "Take a cooker, put oil and turn the stove on."
     },
     {
       "id": "f83bc844-a67a-41ba-8235-82e9a2c2927e",
-      "instruction": "Add thalimpu seeds"
+      "instruction": "Add Talimpu Seeds."
     },
     {
       "id": "10d030fd-4237-414b-8581-c8296cb2ab64",
-      "instruction": "Next add onion,  curry leaves,  chili"
+      "instruction": "Next add onion, curry leaves (optional), and chilies."
     },
     {
       "id": "cf7b5629-a9c7-4d1a-a9f3-d23ebf45c736",
-      "instruction": "Light golden brown add turmeric powder."
+      "instruction": "Wait until onions are light golden brown, then add turmeric powder."
     },
     {
       "id": "50fa269c-5881-4187-a620-9f6f02a67e40",
-      "instruction": "Add beans  , salt"
+      "instruction": "Add beans and tomato (if beans are less), then add salt."
     },
     {
       "id": "94047da5-b401-4c39-a68c-d4c5f38b8bba",
-      "instruction": "Add little bit water put whistle"
+      "instruction": "Put whistle."
     },
     {
       "id": "082512fe-9daa-4a86-b866-c9c5d8734684",
-      "instruction": "One whistle"
+      "instruction": "Wait for one whistle. Release all the stream before opening the cooker."
     },
     {
       "id": "89296e48-5493-4124-a47b-e639ae86bda4",
-      "instruction": "Stove off. Salt to taste."
+      "instruction": "Add water if the water is not enough. Once water is enough, turn off stove off. Add salt to taste."
     }
   ],
   "createdAt": "2026-10-29T19:38:00.060Z",
-  "updatedAt": "2026-10-30T14:02:13.173Z",
+  "updatedAt": "2026-11-23T17:55:44.523Z",
   "prepDurationMinutes": 30,
   "waitingDurationMinutes": 5,
   "cookDurationMinutes": 10,
-  "totalDurationMinutes": 45
+  "totalDurationMinutes": 45,
+  "note": "If beans are less, then tomato and potato can be added. "
 }
