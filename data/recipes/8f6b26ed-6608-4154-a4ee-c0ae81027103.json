@@ -7,21 +7,21 @@
   "difficulty": "easy",
   "ingredients": [
     {
-      "ingredientId": "ingredient-okra-lady-s-finger--ec6825",
-      "quantity": "0.5 kg",
-      "note": "Chop into small pieces. And separate so stickiness goes away."
+      "ingredientId": "ing-oil-b4b15509",
+      "quantity": "To soak the chillies"
     },
     {
       "ingredientId": "ing-talimpu-seeds-8d05bd59",
       "quantity": "2 teaspoons"
     },
     {
-      "ingredientId": "ing-chilli",
-      "quantity": "5 to 6"
+      "ingredientId": "ingredient-okra-lady-s-finger--ec6825",
+      "quantity": "0.5 kg",
+      "note": "Chop into small pieces. And separate so stickiness goes away."
     },
     {
-      "ingredientId": "ing-oil-b4b15509",
-      "quantity": "To soak the chillies"
+      "ingredientId": "ing-chilli",
+      "quantity": "5 to 6"
     },
     {
       "ingredientId": "ing-garlic-1378ad42",
@@ -78,10 +78,14 @@
       "instruction": "Add salt, then mix."
     },
     {
+      "id": "8735bb17-9790-4f7e-ba7d-d48e7e67d534",
+      "instruction": "Keep mixing so it doesn't burn. Keep mixing towards end so it doesn't get burnt."
+    },
+    {
       "id": "b00a6021-499b-46c4-8b71-db67d9391727",
       "instruction": "After stickiness is fully gone and turns brown (looks editable), then turn off stove."
     }
   ],
   "createdAt": "2026-10-18T17:41:27.064Z",
-  "updatedAt": "2026-11-27T16:05:25.630Z"
+  "updatedAt": "2026-11-27T16:07:42.910Z"
 }
