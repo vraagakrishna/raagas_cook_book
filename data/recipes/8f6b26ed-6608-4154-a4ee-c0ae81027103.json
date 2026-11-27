@@ -1,0 +1,79 @@
+{
+  "id": "8f6b26ed-6608-4154-a4ee-c0ae81027103",
+  "name": "Okra fry",
+  "categoryId": "cat-curry",
+  "teacherId": "teacher-amma",
+  "servings": 3,
+  "difficulty": "easy",
+  "ingredients": [
+    {
+      "ingredientId": "ingredient-okra-lady-s-finger--ec6825",
+      "quantity": "0.5 kg",
+      "note": "Chop into small pieces. And separate so stickiness goes away."
+    },
+    {
+      "ingredientId": "ing-talimpu-seeds-8d05bd59",
+      "quantity": "2 teaspoons"
+    },
+    {
+      "ingredientId": "ing-chilli",
+      "quantity": "5 to 6"
+    },
+    {
+      "ingredientId": "ing-oil-b4b15509",
+      "quantity": "To soak the chillies"
+    },
+    {
+      "ingredientId": "ing-garlic-1378ad42",
+      "quantity": "2 cloves"
+    },
+    {
+      "ingredientId": "ing-salt-88e59097",
+      "quantity": "Enough"
+    },
+    {
+      "ingredientId": "ing-turmeric-powder-a60550b4",
+      "quantity": "Enough"
+    }
+  ],
+  "steps": [
+    {
+      "id": "5491b212-dabc-44db-ae4c-a41a7aaf1042",
+      "instruction": "Bowl on stove and turn stove on. Add oil, then thalimpu seeds."
+    },
+    {
+      "id": "c34385b7-abe8-47d2-8f18-213cf02c5193",
+      "instruction": "Add chillies and mix."
+    },
+    {
+      "id": "21283ab7-1c0f-4f85-91c6-b886a060ff43",
+      "instruction": "Add pasupu and mix."
+    },
+    {
+      "id": "b9062e64-e10e-4c91-be72-243b153e2f9e",
+      "instruction": "Add Okra and mix."
+    },
+    {
+      "id": "2645617b-643a-4bf3-b83d-2ed894b6ee77",
+      "instruction": "Close bowl with lid."
+    },
+    {
+      "id": "4eb64529-91a3-4063-b391-10e0773b33c1",
+      "instruction": "Wait for few minutes and mix. Repeat."
+    },
+    {
+      "id": "3b0374f2-9f94-4010-ad16-aedeeae25a71",
+      "instruction": "After stickiness is mostly gone, add garlic then mix."
+    },
+    {
+      "id": "b717f52b-3a8f-40d6-a144-b85a22549844",
+      "instruction": "Add salt, then mix."
+    },
+    {
+      "id": "b00a6021-499b-46c4-8b71-db67d9391727",
+      "instruction": "After stickiness is fully gone and turns brown (looks editable), then turn off stove."
+    }
+  ],
+  "createdAt": "2026-10-18T17:41:27.064Z",
+  "updatedAt": "2026-11-27T16:01:03.804Z"
+}
