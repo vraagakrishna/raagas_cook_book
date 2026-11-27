@@ -34,6 +34,14 @@
     {
       "ingredientId": "ing-turmeric-powder-a60550b4",
       "quantity": "Enough"
+    },
+    {
+      "ingredientId": "ing-peanuts-7d785ec6",
+      "quantity": "Handful"
+    },
+    {
+      "ingredientId": "ing-curry-leaves-fcb1daf6",
+      "quantity": "Some"
     }
   ],
   "steps": [
@@ -43,11 +51,11 @@
     },
     {
       "id": "c34385b7-abe8-47d2-8f18-213cf02c5193",
-      "instruction": "Add chillies and mix."
+      "instruction": "Add chillies, curry leaves and peanuts and mix."
     },
     {
       "id": "21283ab7-1c0f-4f85-91c6-b886a060ff43",
-      "instruction": "Add pasupu and mix."
+      "instruction": "Add pasupu and mix. Peanuts should turn brown."
     },
     {
       "id": "b9062e64-e10e-4c91-be72-243b153e2f9e",
@@ -75,5 +83,5 @@
     }
   ],
   "createdAt": "2026-10-18T17:41:27.064Z",
-  "updatedAt": "2026-11-27T16:01:03.804Z"
+  "updatedAt": "2026-11-27T16:05:25.630Z"
 }
